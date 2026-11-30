@@ -71,13 +71,9 @@ I enjoy building fast with AI-assisted tools, but I still care about the underly
 
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/mahesh-t.cb593801/badges/credly)
 
-## Contribution Snake
+## Contribution Hive
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maasu-23/maasu-23/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maasu-23/maasu-23/output/github-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/maasu-23/maasu-23/output/github-snake.svg" />
-</picture>
+<img alt="Contribution graph drawn as a honeycomb: busier days hold more honey, and pixel bees carry nectar from flowers to a beehive" src="https://raw.githubusercontent.com/maasu-23/maasu-23/output/honeycomb-dark.svg" />
 
 ---
 
