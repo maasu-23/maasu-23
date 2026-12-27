@@ -14,6 +14,8 @@ I enjoy building fast with AI-assisted tools, but I still care about the underly
 
 ## Featured Projects
 
+**[liability-lens-aws](https://github.com/maasu-23/liability-lens-aws)** — 🏆 2nd place in the AWS Builder Center "No Pipeline, No Problem" weekend challenge. An AI case assistant for Indian bank-fraud victims: it uses Tesseract OCR (English + Hindi) to read SMS and UPI screenshots, works out what the bank may owe under RBI rules, lists the deadlines, and drafts the complaints. Serverless on AWS with Bedrock AgentCore, where the model talks and the code decides.
+
 **[mercato](https://github.com/maasu-23/mercato)** — an agentic shopping assistant with no pre-loaded catalog. It discovers products live via web search and UCP, orchestrated with LangGraph + Claude on Bedrock, and deployed on Lambda + API Gateway secured by AWS IAM (SigV4) auth. Built, tested, and running live.
 
 **[oink-oink](https://github.com/maasu-23/oink-oink)** — a reinforcement learning agent trained with a neural network topology derived from the fruit fly connectome (FlyWire), learning to dodge obstacles in a 2D pig-sprite environment. Built with PyTorch/PPO on Gymnasium + Pygame, trained at scale on AWS SageMaker, with a Bedrock (Claude) agent supervising training and explaining the underlying neurobiology. Connectome-constrained networks learned ~1.5x faster than random baselines across a 9-job multi-seed SageMaker run.
