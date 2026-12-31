@@ -2,7 +2,14 @@
 
 2nd-year CS student building agentic AI systems on AWS, working toward engineering internships.
 
-I like projects that are actually deployed and tested, not just demoed locally — if it doesn't run behind a real endpoint with real tests, I don't consider it done.
+I enjoy building fast with AI-assisted tools, but I still care about the underlying architecture being solid — vibe coding gets me to a working prototype quickly, and then I go back and make sure it's actually built right.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maasu-23/maasu-23/main/assets/pig-dark.svg" />
+    <img width="70%" alt="Animated ASCII art: a pig in a hoodie wakes up, chugs an OINK energy drink and locks in on a laptop" src="https://raw.githubusercontent.com/maasu-23/maasu-23/main/assets/pig-light.svg" />
+  </picture>
+</p>
 
 ## Let's Connect
 
@@ -14,10 +21,6 @@ I like projects that are actually deployed and tested, not just demoed locally �
 - **Document AI:** multilingual OCR (English and Hindi) and deterministic rule engines paired with LLMs
 - **Machine learning:** reinforcement learning and connectome-constrained neural networks
 - **Cloud engineering:** serverless architecture, API security and automated testing
-
-## Vibe coding
-
-I enjoy building fast with AI-assisted tools, but I still care about the underlying architecture being solid — vibe coding gets me to a working prototype quickly, and then I go back and make sure it's actually built right.
 
 ## Featured Projects
 
