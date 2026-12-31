@@ -8,9 +8,16 @@ I like projects that are actually deployed and tested, not just demoed locally �
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahesh-t-25a62a370)
 
-## Vibe coding & open source
+## Areas of Focus
 
-I enjoy building fast with AI-assisted tools, but I still care about the underlying architecture being solid — vibe coding gets me to a working prototype quickly, and then I go back and make sure it's actually built right. I'm also looking to get more involved in open-source contribution.
+- **Agentic AI:** LLM agent orchestration, tool use and real-time web retrieval
+- **Document AI:** multilingual OCR (English and Hindi) and deterministic rule engines paired with LLMs
+- **Machine learning:** reinforcement learning and connectome-constrained neural networks
+- **Cloud engineering:** serverless architecture, API security and automated testing
+
+## Vibe coding
+
+I enjoy building fast with AI-assisted tools, but I still care about the underlying architecture being solid — vibe coding gets me to a working prototype quickly, and then I go back and make sure it's actually built right.
 
 ## Featured Projects
 
@@ -22,34 +29,14 @@ I enjoy building fast with AI-assisted tools, but I still care about the underly
 
 ## Tech Stack
 
-**Cloud & AWS Services**
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-FF9900?style=flat-square&logo=amazonbedrock&logoColor=white)
-![Amazon Cognito](https://img.shields.io/badge/Amazon%20Cognito-DD344C?style=flat-square&logo=amazoncognito&logoColor=white)
-![AWS Amplify](https://img.shields.io/badge/AWS%20Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white)
-![Amazon SageMaker](https://img.shields.io/badge/Amazon%20SageMaker-01A88D?style=flat-square&logo=amazonsagemaker&logoColor=white)
-
-**Data & Storage**
-
-![Amazon DynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**AI / Agents**
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+| Area | Technologies |
+| --- | --- |
+| **Agentic AI** | Amazon Bedrock, Bedrock AgentCore, Claude, LangGraph, Strands Agents |
+| **Machine learning** | Reinforcement learning (PPO), PyTorch, Amazon SageMaker, Gymnasium, OCR (Tesseract) |
+| **Cloud (AWS)** | Lambda, API Gateway, IAM, Cognito, Amplify, CDK |
+| **Data and storage** | DynamoDB, S3, MySQL |
+| **Languages** | Python, Rust |
+| **Tooling** | Git, GitHub Actions, pytest |
 
 ## Credentials
 
@@ -75,7 +62,10 @@ I enjoy building fast with AI-assisted tools, but I still care about the underly
 
 ## Contribution Hive
 
-<img alt="Contribution graph drawn as a honeycomb: busier days hold more honey, and pixel bees carry nectar from flowers to a beehive" src="https://raw.githubusercontent.com/maasu-23/maasu-23/output/honeycomb-dark.svg" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maasu-23/maasu-23/output/honeycomb-dark.svg" />
+  <img alt="Contribution graph drawn as a honeycomb: busier days hold more honey, and pixel bees carry nectar from flowers to a beehive" src="https://raw.githubusercontent.com/maasu-23/maasu-23/output/honeycomb.svg" />
+</picture>
 
 ---
 
